@@ -1,0 +1,26 @@
+# Python / Django
+*.pyc
+__pycache__/
+*.sqlite3
+*.log
+*.env
+*.venv/
+*.idea/
+*.vscode/
+*.DS_Store
+
+# Flutter / Dart
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.idea/
+*.iml
+*.apk
+*.app
+*.keystore
+*.gradle
+*.lock
+.DS_Store
